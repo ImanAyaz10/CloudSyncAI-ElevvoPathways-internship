@@ -1,0 +1,361 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+    background: #000000;
+    color: #facc15;   /* soft yellow */
+    transition: 0.4s ease;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: #181717;
+    border-bottom: 1px solid #facc15;
+}
+
+nav h2 {
+    color: #facc15;
+    font-weight: 700;
+}
+
+
+nav button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+section {
+    padding: 200px 20px;
+    text-align: center;
+}
+
+.hero {
+    background: linear-gradient(135deg, #facc15, #e2dbed);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #111111;
+}
+
+.cta {
+    padding: 80px 85px;
+    border:black solid 10px;
+    font-size: 15px;
+    border-radius: 100px;
+    border-color: #facc15;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.final-cta {
+    background:black;
+    color: #facc15;
+    padding: 70px 20px;
+    font-size: 28px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+
+.features {
+    background: #000000;
+    padding: 100px 20px;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+
+.features h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #facc15;
+}
+/*
+
+.card {
+    
+    background: #111;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: #facc15;
+    border: #facc15 solid 1px;
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    min-height: 220px;   /* makes all cards same height 
+
+}
+.card:hover {
+    transform: translateY(-10px);
+    background: #facc15;
+    color: black;
+}
+*/
+
+.card {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 204, 21, 0.05);
+    border: 1px solid rgba(250, 204, 21, 0.3);
+    border-radius: 20px;
+    padding: 30px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    background: #facc15;
+    color: black;
+    transform: translateY(-8px);
+
+}
+
+
+.card h3 {
+    transition: 0.3s ease;
+}
+
+.card:hover h3 {
+    transform: scale(1.05);
+}
+
+.testimonials {
+    padding: 100px 20px;
+}
+
+.testimonials h2 {
+    margin-bottom: 40px;
+    color: #facc15;
+    font-size: 36px;
+}
+
+.testimonials .card p {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.testimonials .card span {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.testimonials .card:hover {
+    transform: translateY(-8px);
+}
+
+
+button, .cta {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    background: #facc15;
+    color: black;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: white;
+}
+
+footer {
+    background: #111111;
+    padding: 100px 20px;
+    text-align: center;
+    margin-top: 60px;
+    border-top: 1px solid #facc15;
+}
+
+.footer-content h3 {
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #facc15;
+}
+
+.footer-content p {
+    margin-bottom: 15px;
+    color: #facc15;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #facc15;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.credit {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.7;
+    color: #ebbe0a;
+}
+
+.highlight {
+    background: #eeebf2;
+}
+
+.final-cta {
+    
+    border-radius: 10px;
+    border-color: #facc15;
+    border-color: #facc15;
+}
+/* TESTIMONIALS */
+.testimonials {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+/*.carousel {
+    position: relative;
+    max-width: 1000px;
+    max-height: 800px;
+    margin: 30px auto;
+}
+
+.testimonial-card {
+    display: none;
+    background: #111;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #facc15;
+}*/
+
+.carousel {
+    overflow: hidden;
+    max-width: 700px;
+    margin: 40px auto;
+    position: relative;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+}
+
+.testimonial-card {
+    min-width: 100%;
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 204, 21, 0.08);
+    border: 1px solid rgba(250, 204, 21, 0.4);
+}
+
+
+.testimonial-card.active {
+    display: block;
+}
+
+.testimonial-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 2px solid #facc15;
+}
+
+.stars {
+    color: #facc15;
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+/* LIGHT MODE FIX */
+.light-mode .testimonial-card {
+    background: #fff9db;
+    color: #111;
+}
+
+/* STATS SECTION */
+.stats {
+    padding: 80px 20px;
+    background: #000;
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.stats h3 {
+    font-size: 36px;
+    color: #facc15;
+}
+
+.stats p {
+    margin-top: 10px;
+}
+
+
+.light-mode {
+    background: #ffffff;
+    color: #111;
+}
+
+.light-mode .features {
+    background: #ffffff;
+}
+
+.light-mode .card {
+    background: #fff9db;   /* light soft yellow */
+    color: #111;
+    border: 1px solid #facc15;
+}
+
+.light-mode nav {
+    background: #ffffff;
+    border-bottom: 1px solid #facc15;
+}
+@media (max-width: 992px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+.logos {
+    padding: 60px 20px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.logo-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    font-weight: 600;
+    opacity: 0.8;
+}
